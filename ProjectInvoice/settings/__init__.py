@@ -290,3 +290,4 @@ COMPANY_TAX_ID = os.environ.get(
 )
 
 COMPANY_CURRENCY = "FCFA"
+
